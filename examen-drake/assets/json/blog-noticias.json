@@ -1,0 +1,130 @@
+{
+  "ultimasNoticias": [
+    {
+      "id": "nuevo-album",
+      "titulo": "Nuevo Álbum de Drake",
+      "descripcion": "Drake ha confirmado el lanzamiento de su nuevo álbum a finales de este año, prometiendo una combinación única de rap y R&B.",
+      "fecha": "2025-08-01",
+      "imagen": "assets/img/noticias/noticia1.jpg",
+      "enlace": "detalle-blog.html?id=nuevo-album"
+    },
+    {
+      "id": "drake-vs-meekmill",
+      "titulo": "Drake vs. Meek Mill: El regreso de la rivalidad",
+      "descripcion": "Luego de años de silencio, Drake y Meek Mill vuelven a encender su rivalidad con nuevas canciones y entrevistas.",
+      "fecha": "2025-08-03",
+      "imagen": "assets/img/album/polemica.jpg",
+      "enlace": "detalle-blog.html?id=drake-vs-meekmill"
+    },
+    {
+      "id": "drake-moda",
+      "titulo": "Drake y su impacto en la moda",
+      "descripcion": "Con la colaboración de OVO y Nike, Drake está dejando una marca indeleble en la industria del streetwear.",
+      "fecha": "2025-08-05",
+      "imagen": "assets/img/album/ovoxnike.avif",
+      "enlace": "detalle-blog.html?id=drake-moda"
+    },
+    {
+      "id": "nuevo-sencillo",
+      "titulo": "Drake Lanza Nuevo Sencillo",
+      "descripcion": "Drake lanza un nuevo sencillo que promete revolucionar el verano de 2025 con un estilo único de rap melódico.",
+      "fecha": "2025-08-10",
+      "imagen": "assets/img/noticias/nokia.jpg",
+      "enlace": "detalle-blog.html?id=nuevo-sencillo"
+    }
+  ],
+  "polemica": [
+    {
+      "id": "drake-vs-pusha-t",
+      "titulo": "Drake vs. Pusha T",
+      "descripcion": "Una de las disputas más intensas del rap moderno, con acusaciones, canciones y hasta revelaciones personales.",
+      "fecha": "2025-08-07",
+      "imagen": "assets/img/album/polemica2.jpg",
+      "enlace": "detalle-blog.html?id=drake-vs-pusha-t"
+    },
+    {
+      "id": "drake-y-kanye",
+      "titulo": "Drake y Kanye: Rivalidad Inmortal",
+      "descripcion": "La guerra de egos y disqueras entre Drake y Kanye West sigue siendo uno de los enfrentamientos más épicos del rap.",
+      "fecha": "2025-08-09",
+      "imagen": "assets/img/album/polemica3.webp",
+      "enlace": "detalle-blog.html?id=drake-y-kanye"
+    },
+    {
+      "id": "meekmill-back-to-back",
+      "titulo": "Meek Mill Responde a Drake",
+      "descripcion": "Meek Mill lanza un nuevo tema en respuesta a 'Back to Back' de Drake, encendiendo nuevamente la polémica.",
+      "fecha": "2025-08-12",
+      "imagen": "assets/img/album/polemica.jpg",
+      "enlace": "detalle-blog.html?id=meekmill-back-to-back"
+    },
+    {
+      "id": "drake-vs-the-weeknd",
+      "titulo": "Drake vs. The Weeknd",
+      "descripcion": "El enfrentamiento de los dos gigantes de la música canadiense pone en juego la supremacía del rap y R&B.",
+      "fecha": "2025-08-15",
+      "imagen": "assets/img/noticias/drakevs.webp",
+      "enlace": "detalle-blog.html?id=drake-vs-the-weeknd"
+    }
+  ],
+  "moda": [
+    {
+      "id": "ovo-x-nike",
+      "titulo": "OVO x Nike: La colección definitiva",
+      "descripcion": "La última colaboración de OVO con Nike promete ser un éxito entre los fanáticos del streetwear y la moda deportiva.",
+      "fecha": "2025-08-01",
+      "imagen": "assets/img/moda/ovo_nike_collab.jpg",
+      "enlace": "detalle-blog.html?id=ovo-x-nike"
+    },
+    {
+      "id": "drake-fashion-trend",
+      "titulo": "Drake y su influencia en la moda urbana",
+      "descripcion": "Desde las pasarelas hasta las calles, Drake sigue siendo una de las figuras más influyentes en la moda actual.",
+      "fecha": "2025-08-05",
+      "imagen": "assets/img/moda/drake_fashion.jpg",
+      "enlace": "detalle-blog.html?id=drake-fashion-trend"
+    },
+    {
+      "id": "ovo-jersey",
+      "titulo": "El regreso de la camiseta OVO",
+      "descripcion": "El famoso logo de OVO se reinventa con una nueva línea de camisetas que mezclan lujo y estilo.",
+      "fecha": "2025-08-08",
+      "imagen": "assets/img/moda/ovo_jersey.jpg",
+      "enlace": "detalle-blog.html?id=ovo-jersey"
+    },
+    {
+      "id": "drake-new-brand",
+      "titulo": "Drake lanza nueva marca de ropa",
+      "descripcion": "Drake sigue ampliando su imperio, lanzando su propia marca de ropa que ya está causando furor.",
+      "fecha": "2025-08-14",
+      "imagen": "assets/img/moda/drake_new_brand.jpg",
+      "enlace": "detalle-blog.html?id=drake-new-brand"
+    }
+  ],
+  "playlist": [
+    {
+      "id": "mood-nocturno",
+      "titulo": "Mood Nocturno",
+      "descripcion": "Para tus madrugadas reflexivas.",
+      "enlace": "playlist.html?id=mood-nocturno"
+    },
+    {
+      "id": "hits-eternos",
+      "titulo": "Hits Eternos",
+      "descripcion": "Lo más reproducido en la historia de Drake.",
+      "enlace": "playlist.html?id=hits-eternos"
+    },
+    {
+      "id": "barras-del-desamor",
+      "titulo": "Barras del desamor",
+      "descripcion": "Canciones para escuchar con el corazón roto.",
+      "enlace": "playlist.html?id=barras-del-desamor"
+    },
+    {
+      "id": "drake-classics",
+      "titulo": "Clásicos de Drake",
+      "descripcion": "Una recopilación de sus temas más icónicos.",
+      "enlace": "playlist.html?id=drake-classics"
+    }
+  ]
+}

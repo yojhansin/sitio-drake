@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Detalles de Polémica – Drake</title>
+
+  <!-- Fuentes -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;600;800&display=swap" rel="stylesheet" />
+
+  <!-- Bootstrap CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" />
+
+
+  <!-- Estilos personalizados -->
+  <link rel="stylesheet" href="assets/scss/estilos.css" />
+</head>
+
+<body class="bg-dark text-white">
+
+        <div class="navpersonalizado-container">
+          <div class="navpersonalizado-blob" id="navpersonalizado-blob"></div>
+          <a href="index.html" class="navpersonalizado-btn">Home</a>
+          <a href="acerca-de.html" class="navpersonalizado-btn">Acerca de</a>
+          <a href="discografia.html" class="navpersonalizado-btn">Discografía</a>
+          <a href="conciertos.html" class="navpersonalizado-btn">Eventos</a>
+          <a href="blog.html" class="navpersonalizado-btn">Blog</a>
+        </div>
+
+  <!-- Contenido principal -->
+  <main class="container py-5 mt-5 pt-5" id="contenido-polemica">
+    <div class="row justify-content-center align-items-start g-5">
+      <!-- Imagen de la polémica -->
+      <div class="col-md-5">
+        <img id="imagen-polemica" src="" alt="Imagen de la polémica" class="img-fluid rounded-4 shadow" />
+      </div>
+
+      <!-- Información de la polémica -->
+      <div class="col-md-7">
+        <h1 id="titulo-polemica" class="display-5 fw-bold mb-4">Cargando...</h1>
+        <div id="texto-polemica" class="mb-4"></div>
+        <ul id="datos-polemica" class="list-unstyled mt-4"></ul>
+        <a href="acerca-de.html" class="btn btn-outline-light mt-4">← Volver a polémicas</a>
+      </div>
+    </div>
+
+    <!-- Otras polémicas -->
+    <section class="acerca-polemicas py-5">
+      <div class="container">
+        <h2 class="text-center mb-5 fw-bold display-3">Otras Polémicas del artista</h2>
+        <div class="row g-4">
+
+          <!-- Card Meek Mill -->
+          <div class="col-md-4 d-flex">
+            <a href="detalle-polemicas.html?id=meekmill" class="text-decoration-none w-100">
+              <div class="acerca-polemica-card h-100 d-flex flex-column justify-content-between">
+                <h5 class="fw-bold mb-3">Drake vs. Meek Mill (2015)</h5>
+                <p class="mb-0">Meek Mill acusó a Drake de usar ghostwriters. Drake respondió con dos canciones, incluyendo “Back to Back”.</p>
+              </div>
+            </a>
+          </div>
+
+          <!-- Card Pusha T -->
+          <div class="col-md-4 d-flex">
+            <a href="detalle-polemicas.html?id=pusha" class="text-decoration-none w-100">
+              <div class="acerca-polemica-card h-100 d-flex flex-column justify-content-between">
+                <h5 class="fw-bold mb-3">Drake vs. Pusha T (2018)</h5>
+                <p class="mb-0">Pusha T reveló que Drake tenía un hijo oculto. La pelea fue personal y alcanzó niveles virales.</p>
+              </div>
+            </a>
+          </div>
+
+          <!-- Card Millie Bobby Brown -->
+          <div class="col-md-4 d-flex">
+            <a href="detalle-polemicas.html?id=millie" class="text-decoration-none w-100">
+              <div class="acerca-polemica-card h-100 d-flex flex-column justify-content-between">
+                <h5 class="fw-bold mb-3">Drake y menores de edad</h5>
+                <p class="mb-0">Fue criticado por su cercanía con Millie Bobby Brown y otras adolescentes. Redes sociales estallaron en críticas.</p>
+              </div>
+            </a>
+          </div>
+
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Scripts -->
+  <script src="https://code.jquery.com/jquery-3.6.4.min.js "></script>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="assets/js/polemicas.js"></script>
+
+</body>
+</html>

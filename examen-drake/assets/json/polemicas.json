@@ -1,0 +1,47 @@
+[
+  {
+    "id": "meekmill",
+    "titulo": "Drake vs. Meek Mill (2015)",
+    "imagen": "assets/img/album/polemica.jpg",
+    "contenido": [
+      "En 2015, Meek Mill acusó públicamente a Drake de no escribir sus propias letras, insinuando el uso de 'ghostwriters'. Esto desató uno de los beefs más recordados del hip hop moderno.",
+      "En respuesta, Drake lanzó dos canciones: 'Charged Up' y 'Back to Back'. Esta última se volvió viral, ganó memes, aplausos del público e incluso una nominación al Grammy.",
+      "Mientras Meek intentaba defenderse con su propio diss track, la percepción pública ya estaba inclinada a favor de Drake. El beef terminó afectando la carrera de Meek, aunque años después ambos artistas se reconciliaron."
+    ],
+    "datos": {
+      "Inicio del conflicto": "Julio de 2015",
+      "Tracks clave": "Charged Up, Back to Back",
+      "Resolución": "Reconciliación pública en 2018"
+    }
+  },
+  {
+    "id": "pusha",
+    "titulo": "Drake vs. Pusha T (2018)",
+    "imagen": "assets/img/album/polemica2.jpg",
+    "contenido": [
+      "Pusha T reveló en 'The Story of Adidon' que Drake tenía un hijo no reconocido públicamente.",
+      "La portada del tema mostraba a Drake con el rostro pintado de negro, generando aún más controversia.",
+      "El impacto fue tan fuerte que incluso el productor J Prince pidió a Drake no responder."
+    ],
+    "datos": {
+      "Inicio del conflicto": "Mayo de 2018",
+      "Track clave": "The Story of Adidon",
+      "Resolución": "Nunca hubo reconciliación pública"
+    }
+  },
+  {
+    "id": "millie",
+    "titulo": "Drake y menores de edad",
+    "imagen": "assets/img/album/polemica4.jpg",
+    "contenido": [
+      "Drake ha sido objeto de críticas por mantener amistades cercanas con adolescentes famosas, incluyendo a Millie Bobby Brown (conocida por su papel en 'Stranger Things').",
+      "En 2018, Millie declaró públicamente que Drake le enviaba mensajes de texto regularmente para 'darle consejos sobre chicos', lo cual generó inquietud en redes sociales por la diferencia de edad.",
+      "También se le vinculó con otras jóvenes celebridades como Billie Eilish y la modelo Bella Harris (entonces menor de edad), lo que alimentó aún más las sospechas y polémica en línea."
+    ],
+    "datos": {
+      "Inicio de la polémica": "Septiembre de 2018",
+      "Personajes involucrados": "Millie Bobby Brown, Billie Eilish, Bella Harris",
+      "Resolución": "No hubo pronunciamiento oficial de Drake"
+    }
+  }
+]

@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Blog - Drake</title>
+
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;900&display=swap" rel="stylesheet">
+
+  <!-- Bootstrap 5 CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet"/>
+
+  <!-- Bootstrap Icons -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css" rel="stylesheet"/>
+
+  <!-- Font Awesome (iconos sociales) -->
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css " rel="stylesheet"/>
+
+  <!-- Estilos personalizados -->
+  <link rel="stylesheet" href="assets/scss/estilos.css">
+
+  <style>
+
+  </style>
+</head>
+
+<body class="bg-dark text-white">
+
+  <!-- Navbar personalizada -->
+  <div class="navpersonalizado-container">
+    <div class="navpersonalizado-blob" id="navpersonalizado-blob"></div>
+    <a href="index.html" class="navpersonalizado-btn">Home</a>
+    <a href="acerca-de.html" class="navpersonalizado-btn">Acerca de</a>
+    <a href="discografia.html" class="navpersonalizado-btn">Discografía</a>
+    <a href="conciertos.html" class="navpersonalizado-btn">Eventos</a>
+    <a href="blog.html" class="navpersonalizado-btn active">Blog</a>
+  </div>
+
+  <!-- Header del Blog -->
+  <header class="blog-hero-header position-relative text-center py-5 text-white">
+    <div class="blog-header-bg"></div>
+    <div class="container py-5 position-relative z-1">
+      <h1 class="display-1 fw-bold text-uppercase">Blog.</h1>
+      <h2 class="display-5 fw-normal">Noticias. Más.</h2>
+      <p class="lead">Todo lo que quieres saber de Drake, en un solo lugar.</p>
+    </div>
+  </header>
+
+  <!-- Contenido principal -->
+  <main class="container py-5">
+    <div class="row">
+
+      <!-- Columna izquierda: Contenido -->
+      <div class="col-lg-9 mb-5" id="contenido-principal">
+
+        <!-- Sección: Últimas Noticias -->
+        <section class="mb-5" id="ultimas-noticias">
+          <h2 class="section-title mb-4">📰 Últimas Noticias</h2>
+          <div class="row g-4 align-items-stretch" id="noticias">
+            <div class="col-md-6">
+              <a href="detalle-blog.html?id=nuevo-album" class="text-decoration-none">
+                <div class="card h-100 bg-dark text-white">
+                  <img src="assets/img/noticias/noticia1.jpg" class="card-img-top" alt="Nuevo Álbum de Drake">
+                  <div class="card-body">
+                    <h5 class="card-title">Nuevo Álbum de Drake</h5>
+                    <p class="card-text">Drake ha confirmado el lanzamiento de su nuevo álbum a finales de este año, prometiendo una combinación única de rap y R&B.</p>
+                    <small class="text-muted">Publicado el 1 de agosto de 2025</small>
+                  </div>
+                </div>
+              </a>
+            </div>
+            <!-- Repite para otras noticias -->
+          </div>
+        </section>
+
+        <!-- Sección: Polémicas -->
+        <section class="mb-5" id="polemica">
+          <h2 class="section-title mb-4">🔥 Polémicas y Beefs</h2>
+          <div class="row g-4" id="polémica">
+            <div class="col-md-6">
+              <a href="detalle-blog.html?id=drake-vs-meekmill" class="text-decoration-none">
+                <div class="card h-100 bg-dark text-white">
+                  <img src="assets/img/album/polemica2.jpg" class="card-img-top" alt="Drake vs Pusha T">
+                  <div class="card-body">
+                    <h5 class="card-title">Drake vs. Pusha T</h5>
+                    <p class="card-text">Una de las disputas más intensas del rap moderno, con acusaciones, canciones y hasta revelaciones personales.</p>
+                    <small class="text-muted">Publicado el 7 de agosto de 2025</small>
+                  </div>
+                </div>
+              </a>
+            </div>
+            <!-- Repite para otras noticias -->
+          </div>
+        </section>
+
+        <!-- Sección: Moda -->
+        <section class="mb-5" id="moda">
+          <h2 class="section-title mb-4">🧥 Moda y Estilo</h2>
+          <div class="row g-4" id="moda-content">
+            <div class="col-md-6">
+              <a href="detalle.blog.html?id=ovo-x-nike" class="text-decoration-none">
+                <div class="card h-100 bg-dark text-white">
+                  <img src="assets/img/moda/ovo_nike_collab.jpg" class="card-img-top" alt="OVO x Nike">
+                  <div class="card-body">
+                    <h5 class="card-title">OVO x Nike: La colección definitiva</h5>
+                    <p class="card-text">La última colaboración de OVO con Nike promete ser un éxito entre los fanáticos del streetwear y la moda deportiva.</p>
+                    <small class="text-muted">Publicado el 1 de agosto de 2025</small>
+                  </div>
+                </div>
+              </a>
+            </div>
+            <!-- Repite para otras noticias -->
+          </div>
+        </section>
+
+        <!-- Sección: Playlist -->
+        <section class="mb-5" id="playlist">
+          <h2 class="section-title mb-4">🎧 Playlist Recomendadas</h2>
+          <ul class="list-group list-group-flush bg-dark" id="playlist-content">
+            <li class="list-group-item bg-dark ps-0 border-0">
+              <a href="detalle.blog.html?id=mood-nocturno" class="text-white d-block py-2">
+                🎵 <strong>Mood Nocturno:</strong> Para tus madrugadas reflexivas.
+              </a>
+            </li>
+            <!-- Repite para otras playlists -->
+          </ul>
+        </section>
+
+      </div>
+
+      <!-- Sidebar derecho -->
+      <aside class="col-lg-3">
+        <div class="aside-card">
+          <h5>Últimas Noticias</h5>
+          <p>Entérate de los últimos lanzamientos, premios, nominaciones y anuncios oficiales que rodean a Drake.</p>
+        </div>
+
+        <div class="aside-card">
+          <h5>Polémicas y Beefs</h5>
+          <p>Descubre las controversias más virales y enfrentamientos musicales que marcaron su carrera.</p>
+        </div>
+
+        <div class="aside-card">
+          <h5>Moda y Estilo</h5>
+          <p>OVO, Nike, Jordan: conoce la influencia de Drake en el mundo de la moda y sus colecciones exclusivas.</p>
+        </div>
+
+        <div class="aside-card">
+          <h5>Playlists y Recomendaciones</h5>
+          <p>Explora listas seleccionadas con lo mejor de su repertorio, colaboraciones y rarezas.</p>
+        </div>
+
+      </aside>
+
+    </div>
+  </main>
+
+  <!-- Footer -->
+  <footer class="blog-footer bg-dark text-white py-4">
+    <div class="container">
+      <div class="row">
+        <div class="col-md-4">
+          <h5>Drake</h5>
+          <p>Noticias, música y estilo de vida del artista Drake.</p>
+        </div>
+        <div class="col-md-4">
+          <h5>Categorías</h5>
+          <ul class="list-unstyled">
+            <li><a href="#" class="text-white">Últimas Noticias</a></li>
+            <li><a href="#" class="text-white">Polémicas</a></li>
+            <li><a href="#" class="text-white">Moda</a></li>
+          </ul>
+        </div>
+        <div class="col-md-4">
+          <h5>Síguenos</h5>
+          <a href="#" class="text-white me-2"><i class="fab fa-instagram"></i></a>
+          <a href="#" class="text-white me-2"><i class="fab fa-twitter"></i></a>
+          <a href="#" class="text-white me-2"><i class="fab fa-facebook-f"></i></a>
+          <a href="#" class="text-white me-2"><i class="fab fa-tiktok"></i></a>
+        </div>
+      </div>
+      <hr class="border-light mt-4 mb-3" />
+      <p class="text-center mb-0">© 2025 October’s Very Own. Todos los derechos reservados.</p>
+    </div>
+  </footer>
+
+  <!-- Scripts -->
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js "
+    integrity="sha256-/JqT3SQfawRcv/BIHPThkBvs0OEvtFFmqPF/lYI/Cxo="
+    crossorigin="anonymous"></script>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="assets/js/script.js"></script>
+  <script src="assets/js/blog.js"></script>
+</body>
+</html>

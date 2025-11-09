@@ -1,0 +1,198 @@
+{
+  "canciones": {
+    "gods-plan": {
+      "titulo": "God's Plan",
+      "album": "Scorpion",
+      "duracion": "3:18",
+      "imagen": "assets/img/album/scorpion.jpg"
+    },
+    "energy": {
+      "titulo": "Energy",
+      "album": "",
+      "duracion": "3:32",
+      "imagen": "assets/img/album/nothing.jpg"
+    },
+    "marvins-room": {
+      "titulo": "Marvins Room",
+      "album": "Take Care",
+      "duracion": "5:47",
+      "imagen": "assets/img/album/takecare.jpg"
+    },
+    "hotline-bling": {
+      "titulo": "Hotline Bling",
+      "album": "Views",
+      "duracion": "4:27",
+      "imagen": "assets/img/album/views.jpg"
+    },
+    "rich-flex": {
+      "titulo": "Rich Flex",
+      "album": "Her Loss",
+      "duracion": "3:59",
+      "imagen": "assets/img/album/richflex.jpg"
+    },
+    "first-person-shooter": {
+      "titulo": "First Person Shooter",
+      "album": "For All the Dogs",
+      "duracion": "4:47",
+      "imagen": "assets/img/album/forallthedogs.jpg"
+    },
+    "one-dance": {
+      "titulo": "One Dance",
+      "album": "Views",
+      "duracion": "2:54",
+      "imagen": "assets/img/album/views.jpg"
+    },
+    "in-my-feelings": {
+      "titulo": "In My Feelings",
+      "album": "",
+      "duracion": "3:37",
+      "imagen": ""
+    }
+  },
+  "albumes": {
+    "nothing-was-the-same": {
+      "titulo": "Nothing Was the Same",
+      "anio": 2013,
+      "certificacion": "6× Platinum",
+      "imagen": "assets/img/album/nothing.jpg"
+    },
+    "take-care": {
+      "titulo": "Take Care",
+      "anio": 2011,
+      "certificacion": "8× Platinum",
+      "imagen": "assets/img/album/takecare.jpg"
+    },
+    "views": {
+      "titulo": "Views",
+      "anio": 2016,
+      "certificacion": "8× Platinum",
+      "imagen": "assets/img/album/views.jpg"
+    },
+    "scorpion": {
+      "titulo": "Scorpion",
+      "anio": 2018,
+      "certificacion": "5× Platinum",
+      "imagen": "assets/img/album/scorpion.jpg"
+    }
+  },
+  "explorar": [
+    ["gods-plan", "energy", "marvins-room"],
+    ["hotline-bling", "rich-flex", "first-person-shooter"]
+  ],
+  "playlists": [
+    {
+      "titulo": "This Is Drake",
+      "autor": "Spotify",
+      "imagen": "assets/img/playlist/play1.jpg",
+      "canciones": [
+        ["God’s Plan", "3:18"],
+        ["One Dance", "2:54"],
+        ["In My Feelings", "3:37"],
+        ["Hotline Bling", "4:27"],
+        ["Passionfruit", "3:57"],
+        ["Nice for What", "3:29"],
+        ["Lost In the Fire", "2:22"],
+        ["Laugh Now Cry Later", "4:21"],
+        ["Hold On, We’re Going Home", "3:47"],
+        ["Fake Love", "3:25"],
+        ["Started From the Bottom", "2:54"],
+        ["Back to Back", "3:29"]
+      ]
+    },
+    {
+      "titulo": "Drake: Best Of The Best",
+      "autor": "Best Of The Best",
+      "imagen": "assets/img/playlist/play2.jpeg",
+      "canciones": [
+        ["Headlines", "3:56"],
+        ["Take Care", "4:37"],
+        ["Hotline Bling", "4:27"],
+        ["God’s Plan", "3:18"],
+        ["One Dance", "2:54"],
+        ["Hold On, We’re Going Home", "3:47"],
+        ["Nice for What", "3:29"],
+        ["Started From the Bottom", "2:54"],
+        ["In My Feelings", "3:37"],
+        ["Passionfruit", "3:57"],
+        ["Back to Back", "3:29"],
+        ["Nonstop", "3:58"]
+      ]
+    },
+    {
+      "titulo": "Drake’s 30 Greatest Songs – Ranked!",
+      "autor": "Guardian Music",
+      "imagen": "assets/img/playlist/play3.jpeg",
+      "canciones": [
+        ["Nice For What", "3:29"],
+        ["Child’s Play", "3:26"],
+        ["Hold On, We’re Going Home", "3:47"],
+        ["Hotline Bling", "4:27"],
+        ["Portland", "4:19"],
+        ["Know Yourself", "3:36"],
+        ["Laugh Now Cry Later", "4:21"],
+        ["God’s Plan", "3:18"],
+        ["Toosie Slide", "3:15"],
+        ["Passionfruit", "3:57"],
+        ["In My Feelings", "3:37"],
+        ["Started From the Bottom", "2:54"]
+      ]
+    },
+    {
+      "titulo": "All-Time Hits & Viral Bangers",
+      "autor": "Nils Music Lab",
+      "imagen": "assets/img/playlist/playlist.jpeg",
+      "canciones": [
+        ["Too Much", "5:00"],
+        ["Passionfruit", "3:57"],
+        ["Jungle", "3:35"],
+        ["9", "2:05"],
+        ["Headlines", "3:56"],
+        ["Do Not Disturb", "5:11"],
+        ["Hold On, We’re Going Home", "3:47"],
+        ["Nice For What", "3:29"],
+        ["Child’s Play", "3:26"],
+        ["God’s Plan", "3:18"],
+        ["Hotline Bling", "4:27"],
+        ["One Dance", "2:54"]
+      ]
+    },
+    {
+      "titulo": "BEST OF OLD DRAKE",
+      "autor": "Drake Drew",
+      "imagen": "assets/img/playlist/playlist2.jpeg",
+      "canciones": [
+        ["Best I Ever Had", "4:10"],
+        ["HYFR", "4:09"],
+        ["The Motion", "3:25"],
+        ["Over", "3:57"],
+        ["5 AM in Toronto", "3:10"],
+        ["Fancy", "4:02"],
+        ["Shot For Me", "3:35"],
+        ["Find Your Love", "3:06"],
+        ["Miss Me", "3:55"],
+        ["Crew Love", "5:46"],
+        ["Successful", "4:21"],
+        ["Unforgettable", "4:23"]
+      ]
+    },
+    {
+      "titulo": "Drake’s Hardest Songs",
+      "autor": "varios fans",
+      "imagen": "assets/img/playlist/playlist3.jpeg",
+      "canciones": [
+        ["Summer Sixteen", "4:00"],
+        ["0 To 100 / The Catch Up", "3:56"],
+        ["R.I.C.O.", "4:32"],
+        ["I’m Upset", "2:39"],
+        ["Gyalchester", "4:15"],
+        ["Omertà", "3:04"],
+        ["Nonstop", "3:58"],
+        ["Worst Behavior", "3:02"],
+        ["Energy", "3:32"],
+        ["Back to Back", "3:29"],
+        ["Pound Cake", "5:19"],
+        ["For Free", "4:31"]
+      ]
+    }
+  ]
+}

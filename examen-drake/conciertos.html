@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>conciertoo222</title>
+
+  <!-- Google Fonts: Poppins Semibold -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;900&display=swap" rel="stylesheet">
+
+  <!-- Bootstrap 5 CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet"/>
+
+
+  <!-- Bootstrap Icons -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css" rel="stylesheet" />
+
+
+  <!-- Font Awesome (para iconos sociales) -->
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css " rel="stylesheet"/>
+
+  <!-- Estilos personalizados -->
+  <link rel="stylesheet" href="assets/scss/estilos.css">
+</head>
+
+<body>
+
+        <div class="navpersonalizado-container">
+          <div class="navpersonalizado-blob" id="navpersonalizado-blob"></div>
+          <a href="index.html" class="navpersonalizado-btn">Home</a>
+          <a href="acerca-de.html" class="navpersonalizado-btn">Acerca de</a>
+          <a href="discografia.html" class="navpersonalizado-btn">Discografía</a>
+          <a href="conciertos.html" class="navpersonalizado-btn">Eventos</a>
+          <a href="blog.html" class="navpersonalizado-btn">Blog</a>
+        </div>
+
+  <!-- HEADER CARRUSEL -->
+  <header class="conciertos-hero-header">
+    <div class="conciertos-bg-title">EVENTOS</div>
+    <div class="container conciertos-carousel-container">
+      <div id="entryCarousel" class="carousel slide" data-bs-ride="carousel">
+        <div class="carousel-inner">
+          <!-- Slide 1 -->
+          <div class="carousel-item active">
+            <div class="row justify-content-center g-4">
+              <div class="col-10 col-md-4">
+                <div class="conciertos-blur-card">
+                  <div class="conciertos-card-header">
+                    <div class="conciertos-price">$120</div>
+                    <div class="conciertos-ticket-type">General</div>
+                  </div>
+                  <div class="conciertos-features">
+                    <div class="conciertos-feature"><i class="bi bi-check-circle-fill"></i> 1 bebida incluida</div>
+                    <div class="conciertos-feature"><i class="bi bi-check-circle-fill"></i> Souvenir oficial</div>
+                    <div class="conciertos-feature"><i class="bi bi-check-circle-fill"></i> Entrada Prioritaria</div>
+                  </div>
+                </div>
+              </div>
+              <div class="col-10 col-md-4">
+                <div class="conciertos-blur-card">
+                  <div class="conciertos-card-header">
+                    <div class="conciertos-price">$85</div>
+                    <div class="conciertos-ticket-type">VIP</div>
+                  </div>
+                  <div class="conciertos-features">
+                    <div class="conciertos-feature"><i class="bi bi-check-circle-fill"></i> Cóctel de bienvenida</div>
+                    <div class="conciertos-feature"><i class="bi bi-check-circle-fill"></i> Meet & Greet</div>
+                    <div class="conciertos-feature"><i class="bi bi-check-circle-fill"></i> Merch oficial</div>
+                  </div>
+                </div>
+              </div>
+              <div class="col-10 col-md-4">
+                <div class="conciertos-blur-card">
+                  <div class="conciertos-card-header">
+                    <div class="conciertos-price">$60</div>
+                    <div class="conciertos-ticket-type">Estándar</div>
+                  </div>
+                  <div class="conciertos-features">
+                    <div class="conciertos-feature"><i class="bi bi-check-circle-fill"></i> Estacionamiento</div>
+                    <div class="conciertos-feature"><i class="bi bi-check-circle-fill"></i> Programa digital</div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <!-- Slide 2 -->
+          <div class="carousel-item">
+            <div class="row justify-content-center g-4">
+              <div class="col-10 col-md-4">
+                <div class="conciertos-blur-card">
+                  <div class="conciertos-card-header">
+                    <div class="conciertos-price">$140</div>
+                    <div class="conciertos-ticket-type">Preferencial</div>
+                  </div>
+                  <div class="conciertos-features">
+                    <div class="conciertos-feature"><i class="bi bi-check-circle-fill"></i> Platea Preferencial</div>
+                    <div class="conciertos-feature"><i class="bi bi-check-circle-fill"></i> Barra libre</div>
+                    <div class="conciertos-feature"><i class="bi bi-check-circle-fill"></i> Backstage</div>
+                  </div>
+                </div>
+              </div>
+              <div class="col-10 col-md-4">
+                <div class="conciertos-blur-card">
+                  <div class="conciertos-card-header">
+                    <div class="conciertos-price">$95</div>
+                    <div class="conciertos-ticket-type">Fan Zone</div>
+                  </div>
+                  <div class="conciertos-features">
+                    <div class="conciertos-feature"><i class="bi bi-check-circle-fill"></i> Zona fan</div>
+                    <div class="conciertos-feature"><i class="bi bi-check-circle-fill"></i> Programa impreso</div>
+                  </div>
+                </div>
+              </div>
+              <div class="col-10 col-md-4">
+                <div class="conciertos-blur-card">
+                  <div class="conciertos-card-header">
+                    <div class="conciertos-price">$75</div>
+                    <div class="conciertos-ticket-type">Balcón VIP</div>
+                  </div>
+                  <div class="conciertos-features">
+                    <div class="conciertos-feature"><i class="bi bi-check-circle-fill"></i> Servicio de mesa</div>
+                    <div class="conciertos-feature"><i class="bi bi-check-circle-fill"></i> Cóctel cortesía</div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <!-- Controles del carrusel -->
+        <button class="carousel-control-prev" type="button" data-bs-target="#entryCarousel" data-bs-slide="prev">
+          <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+        </button>
+        <button class="carousel-control-next" type="button" data-bs-target="#entryCarousel" data-bs-slide="next">
+          <span class="carousel-control-next-icon" aria-hidden="true"></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- VENTA DE ENTRADAS -->
+  <section class="conciertos-seccion bg-light">
+    <div class="container text-dark">
+      <h2 class="mb-4 text-center">Compra tus Entradas</h2>
+      <div class="row gx-4">
+        <div class="col-lg-8">
+          <div class="conciertos-ticket-list">
+
+            <!-- Entrada 1 -->
+            <div class="conciertos-ticket-entry">
+              <div class="conciertos-date-box">
+                <span class="conciertos-month">jul</span>
+                <span class="conciertos-day">15</span>
+                <span class="conciertos-year">2025</span>
+              </div>
+              <div class="conciertos-separator"></div>
+              <div class="conciertos-info">
+                <h2>Drake — Toronto</h2>
+                <p>Mar 15, 20:00 · Scotiabank Arena · Toronto, Canadá</p>
+              </div>
+              <button class="conciertos-buy-button">Comprar $120</button>
+            </div>
+
+            <!-- Entrada 2 -->
+            <div class="conciertos-ticket-entry">
+              <div class="conciertos-date-box">
+                <span class="conciertos-month">jul</span>
+                <span class="conciertos-day">22</span>
+                <span class="conciertos-year">2025</span>
+              </div>
+              <div class="conciertos-separator"></div>
+              <div class="conciertos-info">
+                <h2>Drake — Santiago</h2>
+                <p>Mar 22, 20:00 · Estadio Nacional · Santiago, Chile</p>
+              </div>
+              <button class="conciertos-buy-button">Comprar $60</button>
+            </div>
+
+            <!-- Entrada 3 -->
+            <div class="conciertos-ticket-entry">
+              <div class="conciertos-date-box">
+                <span class="conciertos-month">jul</span>
+                <span class="conciertos-day">29</span>
+                <span class="conciertos-year">2025</span>
+              </div>
+              <div class="conciertos-separator"></div>
+              <div class="conciertos-info">
+                <h2>Drake — Buenos Aires</h2>
+                <p>Mié 29, 21:00 · River Plate Stadium · Buenos Aires, Argentina</p>
+              </div>
+              <button class="conciertos-buy-button">Comprar $70</button>
+            </div>
+
+            <!-- Entrada 4 -->
+            <div class="conciertos-ticket-entry">
+              <div class="conciertos-date-box">
+                <span class="conciertos-month">ago</span>
+                <span class="conciertos-day">05</span>
+                <span class="conciertos-year">2025</span>
+              </div>
+              <div class="conciertos-separator"></div>
+              <div class="conciertos-info">
+                <h2>Drake — Lima</h2>
+                <p>Mar 05, 19:30 · Estadio Nacional Peru · Lima, Perú</p>
+              </div>
+              <button class="conciertos-buy-button">Comprar $55</button>
+            </div>
+
+          </div>
+        </div>
+
+        <!-- FAQ -->
+        <aside class="col-lg-4">
+          <h3 class="mb-3 text-dark">Información / FAQ</h3>
+          <div class="conciertos-faq-card">
+            <p class="conciertos-question">¿Qué tipos de pago tenemos?</p>
+            <p class="conciertos-answer">Aceptamos tarjetas de crédito (Visa, MasterCard), débito, y pagos a través de PayPal y WebPay.</p>
+          </div>
+          <div class="conciertos-faq-card">
+            <p class="conciertos-question">¿Cómo recibo mis entradas?</p>
+            <p class="conciertos-answer">Tras la compra, recibirás un email con un PDF adjunto. Puedes imprimirlo o mostrarlo desde tu móvil en la entrada.</p>
+          </div>
+          <div class="conciertos-faq-card">
+            <p class="conciertos-question">¿Hay reembolso o cambio de fecha?</p>
+            <p class="conciertos-answer">Las entradas no son reembolsables. Sin embargo, puedes transferir tu pase a otra persona contactando al soporte.</p>
+          </div>
+          <div class="conciertos-faq-card">
+            <p class="conciertos-question">¿A qué hora abren puertas?</p>
+            <p class="conciertos-answer">Las puertas abren 1 hora antes del show. Llega con tiempo para evitar filas.</p>
+          </div>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="conciertos-site-footer">
+    <div class="container">
+      <div class="footer-content">
+        <div class="footer-section">
+          <h4>Drake</h4>
+          <p>Bienvenido al sitio oficial de Drake. Noticias, música y gira mundial.</p>
+        </div>
+        <div class="footer-section">
+          <h4>Enlaces</h4>
+          <ul>
+            <li><a href="#">Spotify</a></li>
+            <li><a href="#">Apple Music</a></li>
+            <li><a href="#">YouTube</a></li>
+            <li><a href="#">OVO Store</a></li>
+          </ul>
+        </div>
+        <div class="footer-section">
+          <h4>Sígueme</h4>
+          <div class="social-icons">
+            <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+            <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+            <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+            <a href="#" aria-label="TikTok"><i class="fab fa-tiktok"></i></a>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2025 October’s Very Own. Todos los derechos reservados.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Bootstrap 5 JS + Popper -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="assets/js/script.js"></script>
+</body>
+</html>
